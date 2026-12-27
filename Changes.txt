@@ -1,0 +1,16 @@
+Score Plus 10th • 2027
+Extract the whole folder and open index.html. For hosting, deploy all files and the assets folder together. Keep filenames and relative paths unchanged.
+
+The homepage is identical to the earlier index.html. Each subject opens with its original animation and navigation. Use Study + or the dashboard links for the updated question bank, study reader, planner, flashcards, revision and practice tools. Classic and dashboard records are stored separately in the browser. Finish an exam before leaving or reloading the page.
+
+Science • Diagram practice, sketchbook and numericals
+Maths • Formula sheet, construction questions and interactive graph practice
+Social Science • Timelines, event ordering and location maps with Test me
+English • Memory prompts, poetry recall and writing practice
+Tamil • Seven-unit revision, memory prompts and writing practice
+
+Choose All mock papers to start a timed test. The 69 options comprise 18 English, 16 Science, 16 Social Science, 13 Maths and 6 Tamil entries. These include model papers, alternate scans, papers named by code or page range and four historical Tamil papers. They are not 69 distinct years or verified unique papers. Use a custom page range for other reader exercises. Some papers have no separate answer key. Self-mark only attempted questions and follow the printed choices. A page shared by questions and answers may have an approximate cover over the key. Older Tamil archive papers can contain material outside the current syllabus.
+
+The location maps cover 24 indexed past map questions and two July 2026 questions. Tap an individual place to isolate its pin. Test me asks you to tap the correct location. For countries, rivers and regions the pin represents one point. Refer to the printed maps for full boundaries, routes and shaded regions. Map outlines use Natural Earth via world-atlas. See Map-license.txt.
+
+This version separates scans from HTML to reduce initial downloads. The full offline collection remains large. No upload to a public website is required for local practice.

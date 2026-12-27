@@ -1,8 +1,7 @@
 10TH SCORE PLUS  /  TESSERACT LABS
 Tamil Nadu SSLC 2027
 
-Getting started
-Extract the ZIP and open index.html in a current browser. Keep all six HTML files together. Each subject includes its own data and can also be opened directly. Use Ctrl + K inside a subject to search. Bookmarks, notes and progress stay in that browser. Local file storage can vary by browser. Hosting the files together under one origin lets the home page read every subject’s progress. The new storage keys do not import old progress.
+Read Changes.txt for setup, practice tools and mock exams.
 
 Study content
 The project and five supplied textbooks are for Class 10. The Class 12 wording in the reusable brief was adapted to Class 10. The 2027 calendar follows the Directorate of Government Examinations timetable at https://dge.tn.gov.in/docs/hsesslc/2027/2026-27_public_exam_time_table.pdf#page=5
@@ -47,9 +46,6 @@ The 632 important cards include 250 Top 50 picks across the five subjects. There
 Limits to check before classroom use
 The Tamil reader uses the seven-unit book and its matching guide. Older nine-unit guide material and many older paper entries were omitted. Older Tamil and Maths cards do not always have an original scan. Filtered past questions and new guide text still require teacher review. The matching process does not certify that every older reference is gone.
 
-The number of unextracted, unreadable or unverified individual questions is unknown. The collections contain scanned pages, legacy Tamil encodings and mathematical notation. Use the zoomable source pages for wording, diagrams, full choices and worked steps. Some pages are image-only. Some paper cards summarize alternatives together. Text search is limited to indexed material and available text layers. English vocabulary quizzes use practice distractors drawn from other answers. Mock exams use the retained 2026 sets and are self-marked. Only the separate interactive quiz is automatically scored.
+The number of unextracted, unreadable or unverified individual questions is unknown. The collections contain scanned pages, legacy Tamil encodings and mathematical notation. Use the zoomable source pages for wording, diagrams, full choices and worked steps. Some pages are image-only. Some paper cards summarize alternatives together. Text search is limited to indexed material and available text layers. English vocabulary quizzes use practice distractors drawn from other answers. Mock exams include multiple years and are self-marked. Only the separate interactive quiz is automatically scored.
 
-Testing
-Chromium checks covered all 24 views in each subject, quiz scoring, mock start and finish, image loading and layout at 1280 and 375 pixels. Additional Maths checks covered links from and back to the homepage, bookmarking, revision, filters, expiry and supplementary navigation. No full audit of every source page, answer, paper year or sub-question was performed.
-
-Files are larger than the 20 MB target to keep the original pages available offline. No hosting or publishing has been performed.
+Chromium checks covered navigation through all 26 dashboard views per subject and opening and submitting the 69 preset mocks. Individual answers, scans and paper dates have not all been checked.
