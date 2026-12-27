@@ -1,0 +1,55 @@
+10TH SCORE PLUS  /  TESSERACT LABS
+Tamil Nadu SSLC 2027
+
+Getting started
+Extract the ZIP and open index.html in a current browser. Keep all six HTML files together. Each subject includes its own data and can also be opened directly. Use Ctrl + K inside a subject to search. Bookmarks, notes and progress stay in that browser. Local file storage can vary by browser. Hosting the files together under one origin lets the home page read every subject’s progress. The new storage keys do not import old progress.
+
+Study content
+The project and five supplied textbooks are for Class 10. The Class 12 wording in the reusable brief was adapted to Class 10. The 2027 calendar follows the Directorate of Government Examinations timetable at https://dge.tn.gov.in/docs/hsesslc/2027/2026-27_public_exam_time_table.pdf#page=5
+
+Tamil  /  7 units  /  422 reader pages
+479 cards with an answer or worked solution, including 119 retained paper cards and 360 new book or guide cards.
+5 past exam sets represented including four partial sets.
+50 priority cards including the Top 50. 10 matching-text groups and 3 related-topic groups.
+360 cards with quiz options.
+
+English  /  7 units  /  965 reader pages
+674 cards with an answer or worked solution, including 564 retained paper cards and 110 new book or guide cards.
+11 past exam sets represented, plus one model paper.
+219 priority cards including the Top 50. 81 matching-text groups and 15 related-topic groups.
+72 cards with quiz options.
+
+Maths  /  8 units  /  947 reader pages
+536 cards with an answer or worked solution, including 230 retained paper cards and 306 new book or guide cards.
+5 past exam sets represented.
+57 priority cards including the Top 50. 5 matching-text groups and 25 related-topic groups.
+70 cards with quiz options.
+
+Science  /  23 units  /  764 reader pages
+558 cards with an answer or worked solution, including 420 retained paper cards and 138 new book or guide cards.
+11 past exam sets represented, plus one model paper.
+160 priority cards including the Top 50. 47 matching-text groups and 18 related-topic groups.
+144 cards with quiz options.
+
+Social Science  /  27 units  /  955 reader pages
+613 cards with an answer or worked solution, including 528 retained paper cards and 85 new book or guide cards.
+11 past exam sets represented, plus one model paper.
+146 priority cards including the Top 50. 89 matching-text groups and 8 related-topic groups.
+168 cards with quiz options.
+
+Overall coverage
+72 textbook units, 4,053 source pages and 2,860 cards. 999 cards come from new textbook and guide extraction. The other 1,861 are retained paper cards. All 2,860 have answer material, including 306 Maths examples linked to the printed solution. These counts describe entries, not individually verified complete answers or unique question wordings.
+
+The study bank represents 43 subject exam sets and three model sets. Five additional July 2026 supplementary papers have question and answer page navigation. Other printed papers and exercises are available through the reader. The navigator gives a starting page and some material continues onto adjacent pages.
+
+The 632 important cards include 250 Top 50 picks across the five subjects. There are 232 groups of matching normalized card text and 69 related-topic groups. Similarity uses retained topic groupings. Exact card matches may summarize different printed questions. Historical marks include optional questions, with a multi-unit question counted in each linked unit. Unassigned items do not count towards unit totals.
+
+Limits to check before classroom use
+The Tamil reader uses the seven-unit book and its matching guide. Older nine-unit guide material and many older paper entries were omitted. Older Tamil and Maths cards do not always have an original scan. Filtered past questions and new guide text still require teacher review. The matching process does not certify that every older reference is gone.
+
+The number of unextracted, unreadable or unverified individual questions is unknown. The collections contain scanned pages, legacy Tamil encodings and mathematical notation. Use the zoomable source pages for wording, diagrams, full choices and worked steps. Some pages are image-only. Some paper cards summarize alternatives together. Text search is limited to indexed material and available text layers. English vocabulary quizzes use practice distractors drawn from other answers. Mock exams use the retained 2026 sets and are self-marked. Only the separate interactive quiz is automatically scored.
+
+Testing
+Chromium checks covered all 24 views in each subject, quiz scoring, mock start and finish, image loading and layout at 1280 and 375 pixels. Additional Maths checks covered links from and back to the homepage, bookmarking, revision, filters, expiry and supplementary navigation. No full audit of every source page, answer, paper year or sub-question was performed.
+
+Files are larger than the 20 MB target to keep the original pages available offline. No hosting or publishing has been performed.
